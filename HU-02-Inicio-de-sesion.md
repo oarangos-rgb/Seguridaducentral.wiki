@@ -17,7 +17,9 @@ Comparar la contraseña con el hash BCrypt, comprobar que la cuenta esté activa
 
 <!-- Para agregar la captura, guarda la imagen en la carpeta images y reemplaza esta línea por:
 ![HU-02](images/hu-02.png) -->
-_Captura pendiente._
+_
+<img width="1318" height="654" alt="image" src="https://github.com/user-attachments/assets/c1d5fdba-a1cf-4a44-8da1-f216d4b70092" />
+_
 
 ---
 
