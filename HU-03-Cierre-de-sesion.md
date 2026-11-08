@@ -17,7 +17,10 @@ Invalidar la sesión del servidor y redirigir a una página pública.
 
 <!-- Para agregar la captura, guarda la imagen en la carpeta images y reemplaza esta línea por:
 ![HU-03](images/hu-03.png) -->
-_Captura pendiente._
+_
+<img width="780" height="518" alt="image" src="https://github.com/user-attachments/assets/dc27cdaa-8c39-4539-b5ee-f8c3bb82d9fd" />
+<img width="1319" height="632" alt="image" src="https://github.com/user-attachments/assets/f3cc4384-bdfa-4c02-b59f-c127d32ba9dc" />
+_
 
 ---
 
