@@ -16,7 +16,9 @@ La vista y la respuesta de confirmación están contempladas; el envío real de 
 
 <!-- Para agregar la captura, guarda la imagen en la carpeta images y reemplaza esta línea por:
 ![HU-04](images/hu-04.png) -->
-_Captura pendiente._
+_
+<img width="1301" height="669" alt="image" src="https://github.com/user-attachments/assets/d03cc0e1-9823-4fc0-a124-afe4f6551d95" />
+_
 
 ---
 
