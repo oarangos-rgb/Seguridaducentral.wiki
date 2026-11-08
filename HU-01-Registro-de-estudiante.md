@@ -17,7 +17,9 @@ Validar campos requeridos, dominio institucional según la regla del código, lo
 
 <!-- Para agregar la captura, guarda la imagen en la carpeta images y reemplaza esta línea por:
 ![HU-01](images/hu-01.png) -->
-_Captura pendiente._
+_
+<img width="1323" height="661" alt="image" src="https://github.com/user-attachments/assets/b456c758-8641-4517-bd89-e3399d600749" />
+_
 
 ---
 
