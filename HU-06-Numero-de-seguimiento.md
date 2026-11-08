@@ -17,7 +17,9 @@ Generar el número automáticamente al persistir el reporte y mostrarlo al usuar
 
 <!-- Para agregar la captura, guarda la imagen en la carpeta images y reemplaza esta línea por:
 ![HU-06](images/hu-06.png) -->
-_Captura pendiente._
+_
+<img width="1182" height="611" alt="image" src="https://github.com/user-attachments/assets/d56e2e9c-1d5e-421f-a3eb-d4468999b929" />
+_
 
 ---
 
