@@ -17,7 +17,10 @@ Validar el formulario, guardar el reporte y vincularlo al usuario cuando corresp
 
 <!-- Para agregar la captura, guarda la imagen en la carpeta images y reemplaza esta línea por:
 ![HU-05](images/hu-05.png) -->
-_Captura pendiente._
+_
+<img width="1315" height="643" alt="image" src="https://github.com/user-attachments/assets/b6337f7d-44bd-4895-934a-520fc882e663" />
+<img width="1207" height="563" alt="image" src="https://github.com/user-attachments/assets/381325b0-c392-421c-ae1f-b56c84e51695" />
+_
 
 ---
 
