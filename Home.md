@@ -1,27 +1,27 @@
-# 🛡️ Aplicativo Web — UCentral Segura
+#Aplicativo Web — UCentral Segura
 
-> *Registra, analiza y da seguimiento a posibles riesgos digitales antes de confiar en un enlace.*
+>*Registra, analiza y da seguimiento a posibles riesgos digitales antes de confiar en un enlace.*
 
 ---
 
-## Descripción del proyecto
+##Descripción del proyecto
 
 Diseño y desarrollo de **UCentral Segura**, una aplicación web para estudiantes de la **Universidad Central** que permite reportar enlaces, páginas o mensajes sospechosos, inspeccionar técnicamente la URL, analizar la descripción y la evidencia con **IA local (Ollama)** o un **motor de reglas** de respaldo, y entregar un **nivel de riesgo (BAJO / MEDIO / ALTO)**, un **veredicto de URL (SEGURA / SOSPECHOSA / NO_VERIFICABLE)** y recomendaciones, con **número de seguimiento** para consultar cada caso.
 
 | Estado | Detalle |
 | --- | --- |
-| 🟢 **Prototipo funcional** | Java 17 + Spring Boot + PostgreSQL + Thymeleaf — ver [12. Stack tecnológico](12.-Stack-tecnológico) |
-| ✅ **16 historias de usuario** | Documentadas con criterios de aceptación (HU-04 parcial) — ver [09. Historias de usuario](09.-Historias-de-usuario) |
-| 🧩 **Análisis por etapas** | REGISTRO → ANÁLISIS → RIESGO → RECOMENDACIÓN — ver [11. Arquitectura](11.-Arquitectura-del-sistema) |
-| 🔁 **Metodología** | Híbrida **Scrum + Prototipos** |
-| 📄 **Entrega del documento** | 20 de octubre de 2026 |
-| 🎓 **Asignatura** | Práctica de Ingeniería IV — Master: Alexander Briceño |
+|**Prototipo funcional** | Java 17 + Spring Boot + PostgreSQL + Thymeleaf — ver [12. Stack tecnológico](12.-Stack-tecnológico) |
+|**16 historias de usuario** | Documentadas con criterios de aceptación (HU-04 parcial) — ver [09. Historias de usuario](09.-Historias-de-usuario) |
+|**Análisis por etapas** | REGISTRO → ANÁLISIS → RIESGO → RECOMENDACIÓN — ver [11. Arquitectura](11.-Arquitectura-del-sistema) |
+|**Metodología** | Híbrida **Scrum + Prototipos** |
+|**Entrega del documento** | 20 de octubre de 2026 |
+|**Asignatura** | Práctica de Ingeniería IV — Master: Alexander Briceño |
 
-> ⚠️ El resultado del análisis es **orientativo**: no certifica que una página sea segura ni reemplaza a las autoridades competentes. Ver [07. Alcance y limitaciones](07.-Alcance-y-limitaciones).
+>El resultado del análisis es **orientativo**: no certifica que una página sea segura ni reemplaza a las autoridades competentes. Ver [07. Alcance y limitaciones](07.-Alcance-y-limitaciones).
 
 ---
 
-## 👥 Equipo
+##Equipo
 
 | Integrante | Programa |
 | --- | --- |
@@ -33,7 +33,7 @@ Diseño y desarrollo de **UCentral Segura**, una aplicación web para estudiante
 
 ---
 
-## 🗺️ Índice de la documentación
+##Índice de la documentación
 
 ### Descripción General
 - [01. Introducción](01.-Introducción)
