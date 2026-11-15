@@ -1,4 +1,4 @@
-### 🛡️ UCentral Segura — Wiki
+###UCentral Segura — Wiki
 
 **Inicio**
 - [Home](Home)
