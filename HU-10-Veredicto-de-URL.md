@@ -16,7 +16,9 @@ Si no se aporta URL, el resultado debe indicar NO_VERIFICABLE; el texto debe acl
 
 <!-- Para agregar la captura, guarda la imagen en la carpeta images y reemplaza esta línea por:
 ![HU-10](images/hu-10.png) -->
-_Captura pendiente._
+_
+<img width="899" height="539" alt="image" src="https://github.com/user-attachments/assets/7aba6bd9-a573-4288-8674-173eb4939d3a" />
+_
 
 ---
 
