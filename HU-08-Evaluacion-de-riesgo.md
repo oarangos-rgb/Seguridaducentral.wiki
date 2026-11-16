@@ -42,7 +42,9 @@ La evidencia documental es opcional, por lo que el usuario puede realizar un rep
 <!-- Para agregar la captura, guarda la imagen en la carpeta images y reemplaza esta línea por:
 ![HU-08](images/hu-08.png) -->
 
-_Captura pendiente._
+_
+<img width="947" height="411" alt="image" src="https://github.com/user-attachments/assets/77a0f832-37a6-4d35-a4fc-0172864fffe9" />
+_
 
 ---
 
