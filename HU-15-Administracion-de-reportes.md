@@ -17,7 +17,9 @@ Proteger la ruta en el backend y comprobar permisos; la presencia de una vista n
 
 <!-- Para agregar la captura, guarda la imagen en la carpeta images y reemplaza esta línea por:
 ![HU-15](images/hu-15.png) -->
-_Captura pendiente._
+_
+<img width="1137" height="541" alt="image" src="https://github.com/user-attachments/assets/699067a4-d3d1-4699-83c5-cda1b59cd854" />
+._
 
 ---
 
