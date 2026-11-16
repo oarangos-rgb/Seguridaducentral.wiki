@@ -17,7 +17,9 @@ La vista debe estar disponible; el contenido no reemplaza el resultado técnico 
 
 <!-- Para agregar la captura, guarda la imagen en la carpeta images y reemplaza esta línea por:
 ![HU-14](images/hu-14.png) -->
-_Captura pendiente._
+_
+<img width="1352" height="615" alt="image" src="https://github.com/user-attachments/assets/0f14b4f9-915b-496b-ba43-bd8245880b87" />
+_
 
 ---
 
