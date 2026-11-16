@@ -17,7 +17,9 @@ Mostrar el avance de las cuatro etapas y reflejar los estados completado o error
 
 <!-- Para agregar la captura, guarda la imagen en la carpeta images y reemplaza esta línea por:
 ![HU-11](images/hu-11.png) -->
-_Captura pendiente._
+_
+<img width="540" height="299" alt="image" src="https://github.com/user-attachments/assets/08e9b3ef-17f3-40b9-a549-70b75b348c5f" />
+._
 
 ---
 
