@@ -35,7 +35,9 @@ La interfaz presenta una evaluación de seguridad personal que incluye:
 
 ## Captura de pantalla
 
-<!-- PEGA AQUÍ TU CAPTURA DIRECTAMENTE DESDE GITHUB -->
+_
+<img width="1316" height="572" alt="Captura de pantalla 2026-11-16 094744" src="https://github.com/user-attachments/assets/1caa688f-5144-40ee-8548-542440a9b7a2" />
+_
 
 
 
