@@ -17,7 +17,9 @@ Validar el número y mostrar solo la información autorizada por el flujo de seg
 
 <!-- Para agregar la captura, guarda la imagen en la carpeta images y reemplaza esta línea por:
 ![HU-13](images/hu-13.png) -->
-_Captura pendiente._
+_
+<img width="879" height="219" alt="image" src="https://github.com/user-attachments/assets/3299b83c-40a9-4306-991b-2454a2fc6316" />
+_
 
 ---
 
