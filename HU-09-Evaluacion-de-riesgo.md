@@ -17,7 +17,9 @@ Guardar el resultado estructurado y utilizar el motor de reglas como alternativa
 
 <!-- Para agregar la captura, guarda la imagen en la carpeta images y reemplaza esta línea por:
 ![HU-09](images/hu-09.png) -->
-_Captura pendiente._
+_
+<img width="889" height="468" alt="image" src="https://github.com/user-attachments/assets/bc71f273-54da-43db-ab22-b9750f154914" />
+_
 
 ---
 
