@@ -1,25 +1,39 @@
-# HU-15 — Administración de reportes
+
+# HU-15 — Test de Riesgo Digital
 
 | Estado | ⚠️ Parcial |
 | --- | --- |
 
 ## Historia
 
-> **Como** administrador autorizado,
-> **quiero** acceder al panel administrativo de reportes,
-> **para** revisar los casos permitidos por mi rol.
+> **Como** estudiante de UCentral Segura,  
+> **quiero** realizar un test de riesgo digital,  
+> **para** evaluar mi nivel de exposición al compartir información personal en plataformas digitales de empleo.
 
 ## Criterios de aceptación
 
-Proteger la ruta en el backend y comprobar permisos; la presencia de una vista no basta para considerar implementadas funciones de edición, estadísticas o notificaciones no confirmadas en el código.
+1. El usuario debe poder acceder al módulo **Test de Riesgo** desde el menú principal.
+2. El sistema debe presentar 5 preguntas relacionadas con la seguridad digital.
+3. Cada pregunta debe ofrecer opciones de respuesta de selección única.
+4. El sistema debe mostrar una barra de progreso.
+5. El usuario debe poder completar las cinco preguntas.
+6. Al finalizar, el sistema debe procesar las respuestas y mostrar el resultado de la evaluación.
+
+## Evidencia de implementación
+
+El módulo **Test de Riesgo Digital** se encuentra disponible en el menú principal de UCentral Segura.
+
+La interfaz presenta una evaluación de seguridad personal con cinco preguntas, opciones de respuesta y una barra de progreso.
+
+**Estado:** Parcial, pendiente de verificar el resultado final.
 
 ## Captura de pantalla
 
-<!-- Para agregar la captura, guarda la imagen en la carpeta images y reemplaza esta línea por:
-![HU-15](images/hu-15.png) -->
 _
-<img width="1137" height="541" alt="image" src="https://github.com/user-attachments/assets/699067a4-d3d1-4699-83c5-cda1b59cd854" />
-._
+<img width="1314" height="562" alt="image" src="https://github.com/user-attachments/assets/74f1d1c0-e356-4d0e-b63f-4f14e42e9a59" />
+_
+
+
 
 ---
 
